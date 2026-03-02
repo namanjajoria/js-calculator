@@ -1,0 +1,70 @@
+.mainContainer {
+  height: 695px;
+  background-image: url(background-image.avif);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.centerCol,
+.calculatorCol {
+  height: 580px;
+}
+.calculatorCol {
+  border-radius: 8px;
+}
+
+.buttonBoxcol {
+  height: 370px;
+}
+.buttonBox {
+  height: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.backspaceButton,.allClearButton,
+.equal,
+.operatorButtons,
+.numberButtons {
+  width: 80px;
+  height: 45px;
+  background-color: black;
+  color: aqua;
+  border: none;
+}
+.backspaceButton,.allClearButton,
+.equal,
+.numberButtons,
+.operatorButtons {
+  border-radius: 12px;
+  box-shadow: 6px -5px 4px aqua;
+}
+
+.displayBox {
+  height: 200px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+}
+.display {
+  font-size: 30px;
+  padding: 15px;
+  overflow: hidden;
+  word-wrap: break-word;
+}
+
+.backspaceButton:hover,.allClearButton:hover,
+.equal:hover,
+.numberButtons:hover,
+.operatorButtons:hover {
+  filter: brightness(90%);
+  transform: translateY(-1px);
+  transition: 0.2s ease;
+}
+
+.backspaceButton:active,.allClearButton:active,
+.equal:active,
+.numberButtons:active,
+.operatorButtons:active {
+  transform: scale(0.95);
+}

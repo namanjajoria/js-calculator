@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main>
+        <div class="container-fluid mainContainer pt-3">
+            <h1 class="text-dark text-center mb-4">{JAVASCRIPT CALCULATOR}</h1>
+            <div class="row">
+                <div class="col-1 col-md-4"></div>
+                <div class="col-10 col-md-4 centerCol">
+                    <div class="row">
+                        <div class="col-12 col-md-2"></div>
+                        <div class="col-12 col-md-8 calculatorCol bg-dark">
+                            <div class="row mb-2">
+                                <!-- DISPLAY SECTION -->
+                                <di class="col-12 col-md-12 displayBox border-3">
+                                    <h1 class="display text-info">
+
+                                    </h1>
+                                </di
+                                <!--  -->
+                            </div>
+                            <div class="row">
+                                <div class="col-12 col-md-12 buttonBoxcol ps-3">
+
+                                    <div class="row mb-3">
+                                        <div class="col-12 col-md-12 d-flex">
+                                            <button type="button" class="operatorButtons me-3" data-operator="√"><i
+                                                    class="fa-solid fa-square-root-variable"></i></button>
+                                            <button type="button" class="operatorButtons me-3"
+                                                data-operator="sin">sin</button>
+                                            <button type="button" class="operatorButtons me-3"
+                                                data-operator="cos">cos</button>
+                                            <button type="button" class="operatorButtons me-3"
+                                                data-operator="tan">tan</button>
+                                        </div>
+                                    </div>
+
+                                    <div class="row mb-3">
+                                        <div class="col-12 col-md-12 d-flex">
+                                            <button type="button" class="me-3 allClearButton">AC</button>
+                                            <button type="button" class="me-3 backspaceButton"><i
+                                                    class="fa-solid fa-delete-left"></i></button>
+                                            <button type="button" class="me-3 operatorButtons" data-operator="%"><i
+                                                    class="fa-regular fa-percent"></i></button>
+                                            <button type="button" class="me-3 operatorButtons"
+                                                data-operator="/">/</button>
+                                        </div>
+                                    </div>
+
+                                    <div class="row mb-3">
+                                        <div class="col-12 col-md-12 d-flex">
+                                            <button type="button" class="me-3 numberButtons">7</button>
+                                            <button type="button" class="me-3 numberButtons">8</button>
+                                            <button type="button" class="me-3 numberButtons">9</button>
+                                            <button type="button" class="me-3 operatorButtons" data-operator="*"><i
+                                                    class="fa-solid fa-x"></i></button>
+                                        </div>
+                                    </div>
+
+                                    <div class="row mb-3">
+                                        <div class="col-12 col-md-12 d-flex">
+                                            <button type="button" class="me-3 numberButtons">4</button>
+                                            <button type="button" class="me-3 numberButtons">5</button>
+                                            <button type="button" class="me-3 numberButtons">6</button>
+                                            <button type="button" class="me-3 operatorButtons" data-operator="-"><i
+                                                    class="fa-solid fa-minus"></i></button>
+                                        </div>
+                                    </div>
+
+                                    <div class="row mb-3">
+                                        <div class="col-12 col-md-12 d-flex">
+                                            <button type="button" class="  me-3 numberButtons">1</button>
+                                            <button type="button" class="  me-3 numberButtons">2</button>
+                                            <button type="button" class="  me-3 numberButtons">3</button>
+                                            <button type="button" class="  me-3 operatorButtons" data-operator="+"><i
+                                                    class="fa-solid fa-plus"></i></button>
+                                        </div>
+                                    </div>
+
+                                    <div class="row mb-3">
+                                        <div class="col-12 col-md-12 d-flex">
+                                            <button type="button" class=" me-3 operatorButtons"
+                                                data-operator="log">lg</button>
+                                            <button type="button" class="  me-3 numberButtons">0</button>
+                                            <button type="button" class="  me-3 numberButtons">.</button>
+                                            <button type="button" class="  me-3 equal" data-operator="="><i
+                                                    class="fa-solid fa-equals"></i></button>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-2"></div>
+                    </div>
+                </div>
+                <div class="col-1 col-md-4"></div>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
